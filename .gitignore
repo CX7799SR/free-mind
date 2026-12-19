@@ -1,0 +1,17 @@
+# 敏感文件（API key）
+keys.json
+*.key
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 日志
+log.jsonl
+*.log
+
+# 临时
+*.tmp
+.DS_Store
